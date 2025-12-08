@@ -312,7 +312,7 @@
         width: 95%;
         max-width: 700px;
         margin: 20px auto;
-        padding-top: 150px;
+        padding-top: 30px;
         position: relative;
     }
 
@@ -408,7 +408,7 @@
 
     .letter-btn.used {
         opacity: 0.35;
-        pointer-events: none;
+        /* ĐÃ SỬA: Bỏ pointer-events: none để cho phép nhấn lại vào nút đã mờ */
     }
 
     .letter-btn-in-answer {
@@ -601,8 +601,9 @@
         // =================================================================================
         //                                      PHẦN DỮ LIỆU
         // =================================================================================
+
 const textContentData = [
-            `The Report：   			
+            `The Report：                           
 Lee sat among the books at the library and thought about his group project.
 They had to turn it in soon, but he hadn’t even started his part! Jack and Claire were in his group. They had worked hard. They were also very smart, and Lee didn’t want them to get a bad grade.
 Jack did the report. He wrote a lot of very good sentences and described things with great adjectives. Claire drew a nice map of the stars. Now, Lee needed to do his part of the project.
@@ -678,6 +679,7 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
 ];const ipaArray = [
     "/ðə/", "/rɪˈpɔːt/", "/liː/", "/sæt/", "/əˈmʌŋ/", "/ðə/", "/bʊks/", "/ət/", "/ðə/", "/ˈlaɪbrəri/", "/ənd/", "/θɔːt/", "/əˈbaʊt/", "/hɪz/", "/ɡruːp/", "/ˈprɒdʒekt/", "/ðeɪ/", "/hæd/", "/tə/", "/tɜːn/", "/ɪt/", "/ɪn/", "/suːn/", "/bʌt/", "/hiː/", "/ˈhædnt/", "/ˈiːvn/", "/ˈstɑːtɪd/", "/hɪz/", "/pɑːt/", "/dʒæk/", "/ənd/", "/kleə/", "/wɜː/", "/ɪn/", "/hɪz/", "/ɡruːp/", "/ðeɪ/", "/hæd/", "/wɜːkt/", "/hɑːd/", "/ðeɪ/", "/wɜː/", "/ˈɔːlsəʊ/", "/ˈveri/", "/smɑːt/", "/ənd/", "/liː/", "/ˈdɪdnt/", "/wɒnt/", "/ðəm/", "/tə/", "/ɡet/", "/ə/", "/bæd/", "/ɡreɪd/", "/dʒæk/", "/dɪd/", "/ðə/", "/rɪˈpɔːt/", "/hiː/", "/rəʊt/", "/ə/", "/lɒt/", "/əv/", "/ˈveri/", "/ɡʊd/", "/ˈsentənsɪz/", "/ənd/", "/dɪˈskraɪbd/", "/θɪŋz/", "/wɪð/", "/ɡreɪt/", "/ˈædʒɪktɪvz/", "/kleə/", "/druː/", "/ə/", "/naɪs/", "/mæp/", "/əv/", "/ðə/", "/stɑːz/", "/naʊ/", "/liː/", "/ˈniːdɪd/", "/tə/", "/duː/", "/hɪz/", "/pɑːt/", "/əv/", "/ðə/", "/ˈprɒdʒekt/", "/wel/", "/aɪ/", "/səˈpəʊz/", "/aɪ/", "/niːd/", "/tə/", "/stɑːt/", "/maɪ/", "/ˈmɒdl/", "/liː/", "/θɔːt/", "/ˈmeɪkɪŋ/", "/ə/", "/ˈmɒdl/", "/əv/", "/ə/", "/ˈplænɪt/", "/wɒz/", "/ˈrɪəli/", "/hɑːd/", "/liː/", "/traɪd/", "/tə/", "/riːd/", "/ˈsevrəl/", "/bʊks/", "/bʌt/", "/hiː/", "/ˈkʊdnt/", "/ˌkɒmprɪˈhend/", "/ˈeni/", "/əv/", "/ðə/", "/tʃɑːts/", "/wɪə/", "/ˈɡəʊɪŋ/", "/tə/", "/feɪl/", "/bɪˈkɒz/", "/əv/", "/miː/", "/liː/", "/sed/", "/hiː/", "/pʊt/", "/hɪz/", "/hed/", "/daʊn/", "/ɒn/", "/ðə/", "/ˈteɪbl/", "/ənd/", "/sed/", "/aɪ/", "/wɪʃ/", "/aɪ/", "/kʊd/", "/siː/", "/ə/", "/ˈplænɪt/", "/ɪnˈsted/", "/əv/", "/ˈhævɪŋ/", "/tə/", "/riːd/", "/əˈbaʊt/", "/ɪt/", "/ˈsʌdənli/", "/ðeə/", "/wɒz/", "/ə/", "/braɪt/", "/laɪt/", "/liː/", "/wɒz/", "/pʊld/", "/frəm/", "/hɪz/", "/tʃeə/", "/θruː/", "/ðə/", "/ruːf/", "/ənd/", "/raɪt/", "/ˈɪntə/", "/ə/", "/streɪndʒ/", "/ʃɪp/", "/heˈləʊ/", "/kɪd/", "/sed/", "/ən/", "/ˈeɪliən/", "/dɪd/", "/juː/", "/ɑːsk/", "/fə/", "/help/", "/liː/", "/təʊld/", "/ðə/", "/ˈfrendli/", "/ˈeɪliən/", "/ɔːl/", "/əˈbaʊt/", "/hɪz/", "/ˈprɒdʒekt/", "/ðə/", "/ˈeɪliən/", "/əˈɡriːd/", "/tə/", "/help/", "/liː/", "/sɒlv/", "/hɪz/", "/ˈprɒbləm/", "/fɜːst/", "/wiːl/", "/flaɪ/", "/θruː/", "/speɪs/", "/tə/", "/vjuː/", "/ðə/", "/ˈjuːnɪvɜːs/", "/ðen/", "/aɪ/", "/kæn/", "/help/", "/juː/", "/meɪk/", "/ə/", "/ˈmɒdl/", "/əv/", "/maɪ/", "/ˈplænɪt/", "/suːn/", "/ðeɪ/", "/wɜː/", "/ˈɡəʊɪŋ/", "/θruː/", "/ðə/", "/klaʊdz/", "/ðeɪ/", "/pɑːst/", "/ðə/", "/muːn/", "/ðen/", "/ðeɪ/", "/vjuːd/", "/mɑːz/", "/liː/", "/wɒz/", "/ˈveri/", "/ɪkˈsaɪtɪd/", "/ɪnˈsted/", "/əv/", "/ə/", "/bæd/", "/ɡreɪd/", "/hɪz/", "/ɡruːp/", "/wʊd/", "/hæv/", "/ðə/", "/best/", "/ˈprɒdʒekt/", "/ˈevə/", "/ɪts/", "/taɪm/", "/tə/", "/ɡəʊ/", "/həʊm/", "/ðə/", "/ˈeɪliən/", "/ˈfaɪnəli/", "/sed/", "/ɒn/", "/ðə/", "/weɪ/", "/bæk/", "/hiː/", "/helpt/", "/liː/", "/meɪk/", "/ə/", "/ˈmɒdl/", "/əv/", "/ðə/", "/ˈplænɪt/", "/mɑːz/", "/suːn/", "/ðeɪ/", "/wɜː/", "/ɒn/", "/ɜːθ/", "/θæŋks/", "/liː/", "/sed/", "/maɪ/", "/ˈmɒdl/", "/wɪl/", "/biː/", "/ˈɔːsəm/", "/ðen/", "/hiː/", "/tʊk/", "/hɪz/", "/ˈmɒdl/", "/ənd/", "/sed/", "/ˌɡʊdˈbaɪ/", "/tə/", "/hɪz/", "/njuː/", "/frend/"
 ];
+
         // TẠO MẢNG TỪ VỰNG MỚI: Bao gồm tất cả các từ và từ lặp lại
         const uniqueVocab = englishWordsArray.map(word => word.replace(/’/g, "'").toLowerCase());
 
@@ -736,8 +738,14 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
         
         let currentMode = 'reading'; // 'reading' or 'vocab'
         let currentVocabIndex = 0;
-        let selectedLetters = [];
+        // Cải tiến: Lưu trữ ID duy nhất của nút Pool đã được chọn
+        let selectedLetters = []; 
         let isChecking = false;
+
+        // BIẾN MỚI: Lưu trạng thái hiển thị của Audio Controls
+        let isControlsHidden = true; // Mặc định ẩn (hiển thị nút "示")
+        // BIẾN MỚI: Lưu vị trí cuộn
+        let scrollPosition = 0;
 
         // =================================================================================
         //                                      CHỨC NĂNG CHUNG
@@ -746,7 +754,6 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
         function shuffleArray(a) {
             const arr = [...a];
             for (let i = arr.length - 1; i > 0; i--) {
-                // ĐÃ SỬA LỖI: Sử dụng Math.random()
                 const j = Math.floor(Math.random() * (i + 1)); 
                 [arr[i], arr[j]] = [arr[j], arr[i]];
             }
@@ -759,6 +766,19 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
             textContent.style.paddingTop = `${verticalPadding}px`;
             textContent.style.paddingBottom = `${verticalPadding}px`;
         }
+        
+        // HÀM MỚI: Cập nhật hiển thị Audio Controls dựa trên biến trạng thái
+        function updateAudioControlsDisplay() {
+            if (isControlsHidden) {
+                floatingControls.style.display = 'none';
+                showControlsButton.style.display = 'flex';
+                toggleControlsButton.textContent = '藏'; // Giữ nguyên chữ
+            } else {
+                floatingControls.style.display = 'block';
+                showControlsButton.style.display = 'none';
+                toggleControlsButton.textContent = '示'; // Giữ nguyên chữ
+            }
+        }
 
         function switchMode(mode) {
             currentMode = mode;
@@ -766,19 +786,21 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
                 readingModeDiv.style.display = 'flex';
                 vocabModeDiv.style.display = 'none';
                 
-                // Hiển thị hoặc ẩn controls dựa trên trạng thái cuối cùng
-                if (floatingControls.style.display !== 'none' || showControlsButton.style.display === 'flex') {
-                    showControlsButton.style.display = 'flex'; // Mặc định ở chế độ thu gọn nếu chưa ẩn
-                }
-                if (showControlsButton.style.display === 'flex') {
-                    floatingControls.style.display = 'none';
-                } else {
-                    floatingControls.style.display = 'block';
-                }
+                // 1. Khôi phục trạng thái Audio Controls
+                updateAudioControlsDisplay(); 
+                
+                // 2. Khôi phục vị trí cuộn
+                setTimeout(() => {
+                    window.scrollTo(0, scrollPosition);
+                }, 0); 
 
                 contentModeBtn.classList.add('active-mode');
                 vocabModeBtn.classList.remove('active-mode');
             } else if (mode === 'vocab') {
+                
+                // 3. Lưu vị trí cuộn hiện tại trước khi ẩn nội dung
+                scrollPosition = window.scrollY; 
+                
                 readingModeDiv.style.display = 'none';
                 vocabModeDiv.style.display = 'block';
                 
@@ -791,9 +813,20 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
                 
                 // Khởi tạo chế độ luyện từ
                 initializeVocabMode();
+                
+                contentModeBtn.classList.remove('active-mode');
+                vocabModeBtn.classList.add('active-mode');
             }
         }
         
+        // Thêm event listener để lưu vị trí cuộn khi người dùng cuộn (chỉ trong Reading Mode)
+        window.addEventListener('scroll', () => {
+            if (currentMode === 'reading') {
+                scrollPosition = window.scrollY;
+            }
+        });
+
+
         // =================================================================================
         //                                      PHẦN READING MODE (Nội dung)
         // =================================================================================
@@ -851,8 +884,7 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
             while (i < text.length) {
                 let matched = false;
                 
-                <!-- const wordRegex = /^(\w+['’]\w+|\w+)([.,!?;:"'’]?)(\s*)/i;  -->
-                                const wordRegex = /^([\w'’-]+)([.,!?;:"\)]?)(\s*)/i;
+                const wordRegex = /^([\w'’-]+)([.,!?;:"\)]?)(\s*)/i;
                 const wordMatch = text.slice(i).match(wordRegex);
                     
                 if (wordMatch) {
@@ -1020,18 +1052,18 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
             forward5sButton.disabled = false;
         };
         
-        // --- LOGIC NÚT THU GỌN/HIỂN THỊ MỚI ---
+        // --- LOGIC NÚT THU GỌN/HIỂN THỊ CÓ LƯU TRẠNG THÁI ---
 
         // Nút '藏' (Thu gọn)
         toggleControlsButton.onclick = () => {
-            floatingControls.style.display = 'none';
-            showControlsButton.style.display = 'flex'; // Hiển thị nút "示"
+            isControlsHidden = true;
+            updateAudioControlsDisplay();
         };
 
         // Nút '示' (Hiển thị đầy đủ)
         showControlsButton.onclick = () => {
-            floatingControls.style.display = 'block';
-            showControlsButton.style.display = 'none'; // Ẩn nút "示"
+            isControlsHidden = false;
+            updateAudioControlsDisplay();
         };
 
 
@@ -1069,25 +1101,53 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
             renderSelectedLetters();
         }
 
+        // Cải tiến: Thêm ID duy nhất và logic hủy chọn khi click lại vào Pool
         function renderLetterPool(letters) {
             letterPoolDiv.innerHTML = '';
-            letters.forEach(letter => {
+            letters.forEach((letter, index) => {
                 const btn = document.createElement('div');
                 btn.className = 'letter-btn';
                 btn.textContent = letter;
-                btn.onclick = () => selectLetter(letter, btn);
+                // Thêm ID duy nhất để theo dõi, kể cả với ký tự trùng lặp
+                btn.dataset.poolId = `pool-${index}`;
+                
+                btn.onclick = () => {
+                    // YÊU CẦU: Nhấn vào nút đã mờ trong pool để hủy chọn
+                    if (btn.classList.contains('used')) {
+                        removeLetterFromPool(btn.dataset.poolId);
+                    } else {
+                        // Chọn ký tự mới
+                        selectLetter(letter, btn);
+                    }
+                };
                 letterPoolDiv.appendChild(btn);
             });
         }
 
+        // Cải tiến: Lưu ID của nút Pool đã dùng
+        function selectLetter(letter, btn) {
+            // Chỉ thêm nếu nút chưa được đánh dấu là 'used' (mặc dù đã bỏ pointer-events: none, ta vẫn cần kiểm tra)
+            if (btn.classList.contains('used')) return; 
+
+            selectedLetters.push({ 
+                letter: letter, 
+                poolId: btn.dataset.poolId // LƯU ID DUY NHẤT
+            });
+            btn.classList.add('used');
+            renderSelectedLetters();
+            selectedLettersDiv.classList.remove('correct', 'wrong');
+        }
+
+        // Cải tiến: Nút Answer gọi hàm hủy chọn bằng Index
         function renderSelectedLetters() {
             selectedLettersDiv.innerHTML = '';
             selectedLetters.forEach((item, index) => {
                 const btn = document.createElement('div');
                 btn.className = 'letter-btn letter-btn-in-answer';
                 btn.textContent = item.letter;
-                // Truyền index để xóa đúng phần tử
-                btn.onclick = () => removeLetter(index, item.originalBtnText); 
+                // Answer button click: call removeLetterByIndex with the index
+                // YÊU CẦU: Cho phép hủy bất cứ ký tự nào trong phần trả lời
+                btn.onclick = () => removeLetterByIndex(index); 
                 selectedLettersDiv.appendChild(btn);
             });
             
@@ -1097,29 +1157,38 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
             }
         }
         
-        function selectLetter(letter, btn) {
-            selectedLetters.push({ letter: letter, originalBtnText: btn.textContent });
-            btn.classList.add('used');
-            renderSelectedLetters();
-            selectedLettersDiv.classList.remove('correct', 'wrong');
-        }
-
-        function removeLetter(index, originalText) {
-            // Lấy ký tự đang bị xóa
+        // HÀM MỚI: Hủy chọn từ Answer Box (index)
+        function removeLetterByIndex(index) {
+            // 1. Lấy object bị xóa và xóa khỏi mảng
             const removedItem = selectedLetters.splice(index, 1)[0]; 
             
-            // Tìm nút TƯƠNG ỨNG đầu tiên trong pool đang bị 'used' và kích hoạt lại
-            const allBtns = Array.from(letterPoolDiv.children);
-            const firstUsedBtn = allBtns.find(b => b.textContent === removedItem.originalBtnText && b.classList.contains('used'));
+            // 2. Tìm nút gốc trong Pool bằng poolId và kích hoạt lại
+            const originalPoolBtn = document.querySelector(`#letterPool .letter-btn[data-pool-id="${removedItem.poolId}"]`);
             
-            if (firstUsedBtn) {
-                 firstUsedBtn.classList.remove('used');
+            if (originalPoolBtn) {
+                 originalPoolBtn.classList.remove('used');
             }
 
+            // 3. Render lại và reset trạng thái
             isChecking = false;
-            renderSelectedLetters();
+            renderSelectedLetters(); 
             selectedLettersDiv.classList.remove('correct', 'wrong');
         }
+
+        // HÀM MỚI: Hủy chọn từ Pool (poolId)
+        function removeLetterFromPool(poolId) {
+            // Tìm index của ký tự đầu tiên trong selectedLetters có poolId này
+            const indexToRemove = selectedLetters.findIndex(item => item.poolId === poolId);
+            
+            if (indexToRemove !== -1) {
+                // Sử dụng hàm hủy chọn đã tạo (cũng sẽ kích hoạt lại nút Pool)
+                removeLetterByIndex(indexToRemove);
+            }
+        }
+        
+        // --- LOGIC CŨ (Đã bị loại bỏ) ---
+        // function removeLetter(index, originalText) { ... }
+
 
         function checkVocabAnswer() {
             const userAnswer = selectedLetters.map(item => item.letter).join('');
@@ -1177,6 +1246,10 @@ Soon, they were going through the clouds. They passed the moon. Then they viewed
         vocabModeBtn.addEventListener('click', () => switchMode('vocab'));
 
         initializeTextContent();
+        // Cập nhật: Khởi tạo trạng thái bảo lưu audio và cuộn
+        isControlsHidden = true; 
+        updateAudioControlsDisplay(); 
+        
         switchMode('reading'); // Khởi động ở chế độ "Nội dung" mặc định
     </script>
 </body>
